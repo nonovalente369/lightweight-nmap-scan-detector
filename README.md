@@ -1,4 +1,4 @@
-# EASY NMAP LOGGER 🛡️
+# LIGHTWEIGHT NMAP LOGGER 🛡️
 
 A lightweight, Python-based network security analyzer designed to detect and log common Nmap scanning techniques. This tool uses **Scapy** for deep packet inspection and **Socket** programming to create a functional honeypot "trap."
 
